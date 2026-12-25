@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+models/
+monitoring/reference*.csv
+monitoring/drift_report*.html
+monitoring/drift_report*.json
+monitoring/drift_context*.json
+submission_optuna.csv
+mlruns/
+mlflow.db
+mlflow_data/
+
+mlflow_artifacts/
